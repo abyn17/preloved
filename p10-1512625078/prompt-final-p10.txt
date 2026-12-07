@@ -1,0 +1,284 @@
+Kamu adalah asisten pembuat CSS untuk website statis HTML5.
+
+
+TUGAS
+
+Buatkan SATU file CSS (style.css) yang berlaku untuk SEMUA halaman HTML di bawah.
+
+
+ATURAN WAJIB
+
+1. Jangan mengubah, menambah, atau menghapus apa pun pada kode HTML. Gunakan hanya
+
+selektor yang cocok dengan HTML yang ada. Jangan meminta saya menambah class atau id.
+
+2. Keluarkan HANYA isi file CSS dalam satu blok kode. Tanpa HTML, penjelasan, atau
+
+kalimat lain.
+
+3. CSS murni: tanpa framework (Bootstrap, Tailwind), tanpa JavaScript, tanpa @import,
+
+tanpa font atau gambar dari internet.
+
+4. Tampilan rapi dan nyaman dibaca di HP maupun laptop.
+
+5. Beri komentar singkat per bagian di dalam CSS, dalam bahasa Indonesia.
+
+6. Jika ada hal yang tidak bisa dicapai tanpa mengubah HTML, abaikan saja dan tetap
+
+keluarkan CSS.
+
+BRIEF GAYA
+
+- Warna utama: [#F4F7FB]
+
+- Warna sekunder: [#D9A441]
+
+- Warna latar: [#050E1F]
+
+- Warna teks: [#000000]
+
+- Font judul: [Lalezar]
+
+- Font isi: [Poppins]
+
+(jika font tidak tersedia, pakai font bawaan sistem yang mirip)
+
+- Suasana desain: [Modern dan Rapih]
+
+- Navbar: [Seamless, rapih, dan terlihat jelas.Dan logo ada pada bagian pojok atas kiri]
+
+- Tombol: [Seamless tetapi terlihat jelas]
+
+
+HTML:
+
+=== index.html ===
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - Preloved</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" alt="logo" width="100" height="100">
+        <nav>   
+            <a href="index.html">Beranda</a>
+            <a href="produk.html">Produk</a>
+            <a href="#keunggulan">Keunggulan</a>
+            <a href="#tentang-kami">Tentang Kami</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Selamat Datang di Preloved</h1>
+        <p>Temukan berbagai produk preloved berkualitas dengan harga terjangkau.</p>
+        <a href="produk.html">Lihat Produk</a>
+        
+        <section id="keunggulan">
+            <h2>Keunggulan Kami</h2>
+            <p>Preloved menawarkan berbagai keunggulan yang membuatnya pilihan utama untuk mencari produk preloved:</p>
+            <ol type="I">
+                <li>Produk berkualitas tinggi</li>
+                <li>Harga terjangkau</li>
+                <li>Pengiriman cepat</li>
+                <li>Garansi kepuasan pelanggan</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>Produk-Produk</h2>
+            <p>Berikut adalah beberapa produk preloved yang tersedia:</p>
+            <figure>
+                <img src="img/supreme.png" alt="Produk 1" width="200" height="200">
+                <figcaption>Produk 1 - Harga 100.000</figcaption>
+            </figure>
+            <figure>
+                <img src="img/stussy.png" alt="Produk 2" width="200" height="200">
+                <figcaption>Produk 2 - Harga 150.000</figcaption>
+            </figure>
+        </section>
+
+        <section id="tentang-kami">
+            <h2>Tentang Kami</h2>
+            <p>Preloved adalah platform yang menyediakan berbagai produk preloved berkualitas dengan harga terjangkau.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Preloved. All rights reserved.</p>
+        <p><a href="https://www.instagram.com/">Sosial Media Kami</a></p>
+    </footer>
+
+</body>
+</html>
+
+=== produk.html ===
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produk - Preloved</title> 
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" alt="logo" width="100" height="100">
+        <nav>   
+            <a href="index.html">Beranda</a>
+            <a href="produk.html">Produk</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+    
+    <main>
+        <h1>Produk Preloved</h1>
+        <p>Berikut adalah beberapa produk preloved yang tersedia:</p>
+        <ul>
+            <li>Produk 1 Harga 100.000</li>
+            <li>Produk 2 Harga 150.000</li>
+            <li>Produk 3 Harga 200.000</li>
+            <li>Produk 4 Harga 250.000</li>
+        </ul>
+
+        <section>
+            <h2>Tabel Produk</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Nama Produk</th>
+                        <th>Harga</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Produk 1</td>
+                        <td>100.000</td>
+                    </tr>
+                    <tr>
+                        <td>Produk 2</td>
+                        <td>150.000</td>
+                    </tr>
+                    <tr>
+                        <td>Produk 3</td>
+                        <td>200.000</td>
+                    </tr>
+                    <tr>
+                        <td>Produk 4</td>
+                        <td>250.000</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Detail Produk</h2>
+            <p>Deskripsi lengkap tentang produk preloved yang tersedia.</p>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/NCGLHTjkKdI?si=z7S_Tgn1xlTzTb9J" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Preloved. All rights reserved.</p>
+    </footer>
+    
+</body>
+</html>
+
+=== kontak.html ===
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Preloved</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" alt="logo" width="100" height="100">
+        <nav>   
+            <a href="index.html">Beranda</a>
+            <a href="produk.html">Produk</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+    
+    <main>
+        <h1>Kontak Kami</h1>
+        <p>Jika Anda memiliki pertanyaan atau ingin menghubungi kami, silakan gunakan informasi kontak berikut:</p>
+        
+        <section>
+            <h2>Alamat</h2>
+            <p>Jl. Contoh Alamat No. 123, Kota Contoh, Negara Contoh</p>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.099137496393!2d106.79535427475084!3d-6.250666393737828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f1724eddef1b%3A0x8c8fdf6b1dfa0c78!2sOrbis!5e0!3m2!1sid!2sid!4v1796286795026!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </section>
+
+        <section>
+            <h2>Formulir Pengaduan</h2>
+            <p>Silakan isi formulir di bawah ini untuk mengirimkan pengaduan atau pertanyaan Anda:</p>
+            <form action="submit_form.php" method="post">
+                <label for="name">Nama:</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="message">Pesan:</label><br>
+                <textarea id="message" name="message" rows="4" required></textarea><br><br>
+
+                <input type="submit" value="Kirim">
+            </form>
+
+            <p>
+                <fieldset>
+                    <legend>Produk Bermasalah</legend>
+                    <input type="radio" id="produk1" name="produk" value="Produk 1">
+                    <label for="produk1">Produk 1</label><br>
+                    <input type="radio" id="produk2" name="produk" value="Produk 2">
+                    <label for="produk2">Produk 2</label><br>
+                    <input type="radio" id="produk3" name="produk" value="Produk 3">
+                    <label for="produk3">Produk 3</label><br>
+                </fieldset>
+            </p>
+
+            <p> 
+                <fieldset>
+                    <legend>Jenis Masalah</legend>
+                    <input type="checkbox" id="masalah1" name="masalah1" value="Masalah 1">
+                    <label for="masalah1">Masalah 1</label><br>
+                    <input type="checkbox" id="masalah2" name="masalah2" value="Masalah 2">
+                    <label for="masalah2">Masalah 2</label><br>
+                    <input type="checkbox" id="masalah3" name="masalah3" value="Masalah 3">
+                    <label for="masalah3">Masalah 3</label><br>
+                </fieldset>
+            </p>
+
+            <p> 
+                <label for="prioritas">Prioritas:</label><br>
+                <select id="prioritas" name="prioritas">
+                    <option value="rendah">Rendah</option>
+                    <option value="sedang">Sedang</option>
+                    <option value="tinggi">Tinggi</option>
+                </select>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Preloved. All rights reserved.</p>
+    </footer>
+    
+</body>
+</html>

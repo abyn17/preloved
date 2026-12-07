@@ -1,0 +1,387 @@
+/* ============================================
+   STYLE.CSS - Preloved
+   Satu file CSS untuk semua halaman
+   ============================================ */
+
+/* ---------- Reset Dasar ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ---------- Dasar Body ---------- */
+body {
+    font-family: 'Poppins', 'Segoe UI', Tahoma, sans-serif;
+    background-color: #050E1F;
+    color: #000000;
+    line-height: 1.7;
+}
+
+/* ---------- Header & Navbar ---------- */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 0.75rem 2rem;
+    background-color: rgba(5, 14, 31, 0.92);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+    border-bottom: 1px solid rgba(217, 164, 65, 0.25);
+}
+
+header img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+nav a {
+    color: #F4F7FB;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    transition: all 0.25s ease;
+}
+
+nav a:hover {
+    background-color: #D9A441;
+    color: #050E1F;
+}
+
+nav a[href="index.html"],
+nav a[href="produk.html"],
+nav a[href="kontak.html"] {
+    border: 1px solid transparent;
+}
+
+/* ---------- Konten Utama ---------- */
+main {
+    max-width: 960px;
+    margin: 2.5rem auto;
+    padding: 2rem;
+    background-color: #F4F7FB;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+}
+
+main > h1,
+main > p {
+    text-align: center;
+}
+
+main > h1 {
+    margin-bottom: 0.5rem;
+}
+
+main > p {
+    margin-bottom: 1.5rem;
+}
+
+/* ---------- Judul ---------- */
+h1, h2, legend {
+    font-family: 'Lalezar', 'Arial Black', Impact, sans-serif;
+    font-weight: 400;
+    color: #050E1F;
+    letter-spacing: 0.5px;
+}
+
+h1 {
+    font-size: 2.2rem;
+}
+
+h2 {
+    font-size: 1.6rem;
+    margin-bottom: 0.75rem;
+    border-left: 5px solid #D9A441;
+    padding-left: 0.75rem;
+}
+
+/* ---------- Section ---------- */
+section {
+    margin-top: 2.5rem;
+    padding: 1.5rem;
+    background-color: #ffffff;
+    border-radius: 10px;
+    border: 1px solid rgba(5, 14, 31, 0.08);
+    box-shadow: 0 2px 10px rgba(5, 14, 31, 0.06);
+}
+
+section h2 {
+    margin-bottom: 0.75rem;
+}
+
+section p {
+    margin-bottom: 0.75rem;
+}
+
+/* ---------- Daftar (ol & ul) ---------- */
+ol, ul {
+    margin-left: 1.75rem;
+    margin-top: 0.5rem;
+}
+
+ol li, ul li {
+    margin-bottom: 0.4rem;
+}
+
+/* ---------- Tombol Utama ---------- */
+main > a,
+input[type="submit"] {
+    display: inline-block;
+    background-color: #D9A441;
+    color: #050E1F;
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+    border: none;
+    border-radius: 8px;
+    padding: 0.75rem 2rem;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 14px rgba(217, 164, 65, 0.35);
+}
+
+main > a {
+    margin-top: 0.25rem;
+}
+
+main > a:hover,
+input[type="submit"]:hover {
+    background-color: #050E1F;
+    color: #F4F7FB;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(5, 14, 31, 0.3);
+}
+
+/* ---------- Figure Produk ---------- */
+figure {
+    display: inline-block;
+    text-align: center;
+    margin: 1rem;
+    padding: 1rem;
+    background-color: #F4F7FB;
+    border-radius: 10px;
+    border: 1px solid rgba(5, 14, 31, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+figure:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(5, 14, 31, 0.12);
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+figcaption {
+    margin-top: 0.6rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #050E1F;
+}
+
+/* ---------- Tabel Produk ---------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(5, 14, 31, 0.08);
+}
+
+thead th {
+    background-color: #050E1F;
+    color: #F4F7FB;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    padding: 0.85rem 1rem;
+    text-align: left;
+    border: 1px solid #050E1F;
+}
+
+tbody td {
+    padding: 0.75rem 1rem;
+    border: 1px solid rgba(5, 14, 31, 0.15);
+}
+
+tbody tr:nth-child(even) {
+    background-color: #F4F7FB;
+}
+
+tbody tr:hover {
+    background-color: rgba(217, 164, 65, 0.15);
+}
+
+/* ---------- Video & Peta (iframe) ---------- */
+iframe {
+    display: block;
+    max-width: 100%;
+    width: 100%;
+    height: 320px;
+    border: none;
+    border-radius: 10px;
+    margin-top: 1rem;
+    box-shadow: 0 4px 16px rgba(5, 14, 31, 0.15);
+}
+
+/* ---------- Formulir ---------- */
+label {
+    font-weight: 500;
+    color: #050E1F;
+}
+
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+    width: 100%;
+    max-width: 480px;
+    padding: 0.65rem 0.9rem;
+    margin-top: 0.3rem;
+    margin-bottom: 0.5rem;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    color: #000000;
+    background-color: #ffffff;
+    border: 1px solid rgba(5, 14, 31, 0.25);
+    border-radius: 8px;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #D9A441;
+    box-shadow: 0 0 0 3px rgba(217, 164, 65, 0.25);
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #D9A441;
+    margin-right: 0.35rem;
+    transform: scale(1.15);
+    cursor: pointer;
+}
+
+/* ---------- Fieldset ---------- */
+fieldset {
+    border: 1px solid rgba(5, 14, 31, 0.2);
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1rem;
+    background-color: #F4F7FB;
+}
+
+legend {
+    padding: 0 0.6rem;
+    font-size: 1.15rem;
+    color: #050E1F;
+}
+
+fieldset label {
+    cursor: pointer;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: 2rem;
+    background-color: #050E1F;
+    color: #F4F7FB;
+    border-top: 2px solid #D9A441;
+}
+
+footer p {
+    margin-bottom: 0.35rem;
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: #D9A441;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.25s ease;
+}
+
+footer a:hover {
+    color: #F4F7FB;
+    text-decoration: underline;
+}
+
+/* ---------- Responsif: HP ---------- */
+@media (max-width: 768px) {
+    header {
+        justify-content: center;
+        padding: 0.75rem 1rem;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 0.85rem;
+        padding: 0.45rem 0.75rem;
+    }
+
+    main {
+        margin: 1.5rem 1rem;
+        padding: 1.25rem;
+        border-radius: 10px;
+    }
+
+    h1 {
+        font-size: 1.7rem;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+    }
+
+    section {
+        padding: 1rem;
+    }
+
+    figure {
+        display: block;
+        margin: 1rem 0;
+    }
+
+    iframe {
+        height: 220px;
+    }
+
+    main > a,
+    input[type="submit"] {
+        width: 100%;
+        text-align: center;
+        padding: 0.85rem 1rem;
+    }
+}

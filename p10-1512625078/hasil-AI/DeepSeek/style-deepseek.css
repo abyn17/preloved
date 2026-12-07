@@ -1,0 +1,431 @@
+/* =====================
+   Dasar & Reset
+   ===================== */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: "Poppins", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background: #050E1F;
+    color: #F4F7FB;
+}
+
+/* =====================
+   Header & Navbar
+   ===================== */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.75rem clamp(1rem, 4vw, 2.5rem);
+    background: #050E1F;
+    border-bottom: 2px solid #D9A441;
+}
+
+header img {
+    width: 72px;
+    height: 72px;
+    object-fit: contain;
+    flex-shrink: 0;
+    border-radius: 14px;
+    background: #F4F7FB;
+    padding: 0.25rem;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+}
+
+header nav a {
+    display: inline-block;
+    padding: 0.5rem 0.85rem;
+    border-radius: 999px;
+    color: #F4F7FB;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+header nav a:hover {
+    background: rgba(217, 164, 65, 0.18);
+    color: #D9A441;
+}
+
+/* =====================
+   Area Utama
+   ===================== */
+main {
+    flex: 1;
+    width: calc(100% - 2rem);
+    max-width: 1100px;
+    margin: 1.5rem auto;
+    padding: clamp(1.25rem, 3vw, 2.5rem);
+    background: #F4F7FB;
+    color: #000000;
+    border-radius: 24px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+}
+
+main h1,
+main h2 {
+    font-family: "Lalezar", "Impact", "Arial Black", sans-serif;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    color: #000000;
+}
+
+main h1 {
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    line-height: 1.1;
+}
+
+main h2 {
+    display: inline-block;
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.25rem;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    border-bottom: 3px solid #D9A441;
+}
+
+main p {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    color: #000000;
+}
+
+/* =====================
+   Section & Kartu Konten
+   ===================== */
+main section {
+    margin: 1.5rem 0;
+    padding: clamp(1rem, 2.5vw, 1.5rem);
+    background: #ffffff;
+    border: 1px solid rgba(5, 14, 31, 0.08);
+    border-radius: 18px;
+    overflow-x: auto;
+}
+
+main section::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* =====================
+   Tombol Utama
+   ===================== */
+main > a {
+    display: inline-block;
+    margin: 0.5rem 0 1rem;
+    padding: 0.75rem 1.25rem;
+    background: #D9A441;
+    color: #050E1F;
+    border: 2px solid #D9A441;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+main > a:hover {
+    background: #050E1F;
+    color: #F4F7FB;
+    border-color: #050E1F;
+}
+
+/* =====================
+   Daftar
+   ===================== */
+main ol,
+main ul {
+    padding-left: 1.5rem;
+    margin: 0.75rem 0 1rem;
+}
+
+main li {
+    margin-bottom: 0.35rem;
+    color: #000000;
+}
+
+main li::marker {
+    color: #D9A441;
+    font-weight: 700;
+}
+
+/* =====================
+   Galeri Produk
+   ===================== */
+main figure {
+    float: left;
+    width: calc(50% - 0.75rem);
+    margin: 0.5rem 0.75rem 0.5rem 0;
+    padding: 0.75rem;
+    background: #F4F7FB;
+    border: 1px solid rgba(5, 14, 31, 0.1);
+    border-radius: 16px;
+    text-align: center;
+}
+
+main figure img {
+    display: block;
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    margin: 0 auto 0.5rem;
+    border-radius: 12px;
+    background: #ffffff;
+}
+
+main figcaption {
+    color: #000000;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* =====================
+   Tabel
+   ===================== */
+main table {
+    width: 100%;
+    min-width: 420px;
+    margin: 1rem 0;
+    border-collapse: collapse;
+    background: #ffffff;
+    color: #000000;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+main th,
+main td {
+    padding: 0.75rem 0.9rem;
+    border: 1px solid rgba(5, 14, 31, 0.12);
+    text-align: left;
+}
+
+main th {
+    background: #050E1F;
+    color: #F4F7FB;
+    font-weight: 600;
+}
+
+main tbody tr:nth-child(even) td {
+    background: #F4F7FB;
+}
+
+/* =====================
+   Formulir
+   ===================== */
+form label {
+    display: block;
+    margin-bottom: 0.25rem;
+    color: #000000;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+    width: 100%;
+    max-width: 100%;
+    padding: 0.65rem 0.75rem;
+    color: #000000;
+    background: #ffffff;
+    border: 1px solid rgba(5, 14, 31, 0.25);
+    border-radius: 10px;
+    font: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus,
+select:focus {
+    outline: 3px solid rgba(217, 164, 65, 0.45);
+    border-color: #D9A441;
+}
+
+input[type="submit"] {
+    display: inline-block;
+    padding: 0.7rem 1.25rem;
+    background: #D9A441;
+    color: #050E1F;
+    border: 2px solid #D9A441;
+    border-radius: 999px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+input[type="submit"]:hover {
+    background: #050E1F;
+    color: #F4F7FB;
+    border-color: #050E1F;
+}
+
+fieldset {
+    width: 100%;
+    margin: 1rem 0;
+    padding: 1rem;
+    background: #ffffff;
+    border: 1px solid rgba(5, 14, 31, 0.15);
+    border-radius: 14px;
+}
+
+legend {
+    padding: 0 0.35rem;
+    color: #050E1F;
+    font-weight: 700;
+}
+
+fieldset label {
+    display: inline;
+    margin-left: 0.35rem;
+    font-weight: 400;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+    accent-color: #D9A441;
+    vertical-align: middle;
+}
+
+/* =====================
+   Iframe / Media
+   ===================== */
+main iframe {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 360px;
+    margin: 1rem 0;
+    border: 0;
+    border-radius: 16px;
+    background: #ffffff;
+}
+
+main iframe[src*="youtube"] {
+    height: auto;
+    aspect-ratio: 16 / 9;
+}
+
+main iframe[src*="google.com/maps"] {
+    height: 420px;
+}
+
+/* =====================
+   Footer
+   ===================== */
+footer {
+    margin-top: auto;
+    padding: 1.25rem 1rem;
+    background: #050E1F;
+    color: #F4F7FB;
+    text-align: center;
+    border-top: 2px solid #D9A441;
+}
+
+footer p {
+    margin: 0.35rem 0;
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: #D9A441;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+footer a:hover {
+    color: #F4F7FB;
+    text-decoration: underline;
+}
+
+/* =====================
+   Responsif untuk HP
+   ===================== */
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    header img {
+        width: 60px;
+        height: 60px;
+    }
+
+    header nav {
+        width: 100%;
+        gap: 0.25rem;
+    }
+
+    header nav a {
+        padding: 0.45rem 0.7rem;
+        font-size: 0.9rem;
+    }
+
+    main {
+        width: calc(100% - 1rem);
+        margin: 1rem auto;
+        padding: 1rem;
+        border-radius: 18px;
+    }
+
+    main h1 {
+        font-size: clamp(1.8rem, 8vw, 2.5rem);
+    }
+
+    main figure {
+        float: none;
+        width: 100%;
+        margin: 0.75rem 0;
+    }
+
+    main figure img {
+        max-width: 180px;
+    }
+
+    main table {
+        font-size: 0.9rem;
+    }
+
+    main th,
+    main td {
+        padding: 0.6rem 0.7rem;
+    }
+
+    main iframe[src*="google.com/maps"] {
+        height: 300px;
+    }
+}

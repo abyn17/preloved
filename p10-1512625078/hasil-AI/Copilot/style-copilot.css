@@ -1,0 +1,336 @@
+/* =========================
+   Reset & Pengaturan Dasar
+========================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background-color:#F4F7FB;
+    color:#000000;
+    font-family:Poppins, Arial, Helvetica, sans-serif;
+    line-height:1.7;
+    min-height:100vh;
+}
+
+/* =========================
+   Typography
+========================= */
+h1,
+h2,
+h3{
+    font-family:Lalezar, Arial Black, sans-serif;
+    font-weight:normal;
+    letter-spacing:1px;
+    color:#050E1F;
+    margin-bottom:1rem;
+}
+
+h1{
+    font-size:clamp(2rem, 5vw, 3.5rem);
+}
+
+h2{
+    font-size:clamp(1.5rem, 3vw, 2.2rem);
+}
+
+p,
+li,
+label,
+input,
+textarea,
+select,
+td,
+th{
+    font-size:1rem;
+}
+
+/* =========================
+   Header & Navbar
+========================= */
+header{
+    background:#050E1F;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:1rem 5%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 4px 20px rgba(0,0,0,0.25);
+}
+
+header img{
+    width:80px;
+    height:auto;
+    object-fit:contain;
+}
+
+nav{
+    display:flex;
+    flex-wrap:wrap;
+    gap:0.75rem;
+    justify-content:flex-end;
+}
+
+nav a{
+    color:#F4F7FB;
+    text-decoration:none;
+    padding:0.7rem 1rem;
+    border-radius:10px;
+    transition:0.3s ease;
+    font-weight:600;
+}
+
+nav a:hover,
+nav a:focus{
+    background:#D9A441;
+    color:#050E1F;
+}
+
+/* =========================
+   Layout Utama
+========================= */
+main{
+    width:min(1100px, 92%);
+    margin:auto;
+    padding:2rem 0;
+}
+
+section{
+    background:#ffffff;
+    padding:1.8rem;
+    margin:2rem 0;
+    border-radius:18px;
+    box-shadow:0 8px 25px rgba(5,14,31,0.08);
+}
+
+/* =========================
+   Hero Beranda
+========================= */
+main > h1:first-of-type{
+    margin-top:1rem;
+}
+
+main > p:first-of-type{
+    margin-bottom:1.5rem;
+    max-width:700px;
+}
+
+/* =========================
+   Link & Tombol
+========================= */
+a{
+    color:#D9A441;
+    transition:0.3s ease;
+}
+
+a:hover{
+    opacity:0.85;
+}
+
+main > a,
+input[type="submit"]{
+    display:inline-block;
+    background:#D9A441;
+    color:#050E1F;
+    text-decoration:none;
+    font-weight:700;
+    border:none;
+    border-radius:12px;
+    padding:0.85rem 1.4rem;
+    cursor:pointer;
+    transition:0.3s ease;
+}
+
+main > a:hover,
+input[type="submit"]:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 15px rgba(217,164,65,0.3);
+}
+
+/* =========================
+   List
+========================= */
+ul,
+ol{
+    padding-left:1.5rem;
+    margin-top:1rem;
+}
+
+li{
+    margin-bottom:0.6rem;
+}
+
+/* =========================
+   Produk & Gambar
+========================= */
+figure{
+    display:inline-block;
+    background:#fff;
+    margin:1rem;
+    padding:1rem;
+    border-radius:16px;
+    text-align:center;
+    box-shadow:0 6px 20px rgba(5,14,31,0.1);
+    transition:0.3s ease;
+}
+
+figure:hover{
+    transform:translateY(-5px);
+}
+
+figure img{
+    display:block;
+    max-width:100%;
+    height:auto;
+    margin:auto;
+    border-radius:12px;
+}
+
+figcaption{
+    margin-top:0.8rem;
+    font-weight:600;
+    color:#050E1F;
+}
+
+/* =========================
+   Tabel Produk
+========================= */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:1rem;
+    overflow:hidden;
+    border-radius:12px;
+}
+
+th{
+    background:#050E1F;
+    color:#F4F7FB;
+}
+
+th,
+td{
+    padding:1rem;
+    text-align:left;
+    border:1px solid #dcdcdc;
+}
+
+tr:nth-child(even){
+    background:#f7f8fa;
+}
+
+/* =========================
+   Form Kontak
+========================= */
+form{
+    margin-top:1rem;
+}
+
+input[type="text"],
+input[type="email"],
+textarea,
+select{
+    width:100%;
+    padding:0.9rem;
+    margin-top:0.4rem;
+    border:1px solid #cfcfcf;
+    border-radius:10px;
+    font-family:inherit;
+    background:#fff;
+}
+
+textarea{
+    resize:vertical;
+    min-height:120px;
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+    outline:none;
+    border-color:#D9A441;
+    box-shadow:0 0 0 3px rgba(217,164,65,0.2);
+}
+
+fieldset{
+    border:2px solid #D9A441;
+    border-radius:12px;
+    padding:1rem;
+    margin-top:1rem;
+}
+
+legend{
+    color:#050E1F;
+    font-weight:700;
+    padding:0 0.5rem;
+}
+
+/* =========================
+   Iframe (Video & Maps)
+========================= */
+iframe{
+    width:100%;
+    max-width:100%;
+    border-radius:16px;
+    margin-top:1rem;
+}
+
+/* =========================
+   Footer
+========================= */
+footer{
+    background:#050E1F;
+    color:#F4F7FB;
+    text-align:center;
+    padding:2rem 1rem;
+    margin-top:3rem;
+}
+
+footer a{
+    color:#D9A441;
+    text-decoration:none;
+    font-weight:600;
+}
+
+footer p{
+    margin:0.5rem 0;
+}
+
+/* =========================
+   Responsif Mobile
+========================= */
+@media (max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:1rem;
+        text-align:center;
+    }
+
+    nav{
+        justify-content:center;
+    }
+
+    figure{
+        display:block;
+        margin:1rem 0;
+    }
+
+    section{
+        padding:1.25rem;
+    }
+
+    th,
+    td{
+        padding:0.8rem;
+        font-size:0.95rem;
+    }
+}

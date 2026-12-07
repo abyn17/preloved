@@ -1,0 +1,364 @@
+/* ===== Reset & Dasar ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #050E1F;
+    color: #000000;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===== Header & Navbar ===== */
+header {
+    background-color: #050E1F;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 1.5rem;
+    border-bottom: 2px solid #D9A441;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    display: block;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+    align-items: center;
+}
+
+nav a {
+    color: #F4F7FB;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 0.4rem 0.75rem;
+    border-radius: 6px;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+nav a:hover,
+nav a:focus {
+    background-color: #D9A441;
+    color: #050E1F;
+}
+
+/* ===== Main Content ===== */
+main {
+    flex: 1;
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 2rem 1.25rem;
+    background-color: #F4F7FB;
+    color: #000000;
+}
+
+main h1 {
+    font-family: "Lalezar", "Impact", "Arial Black", sans-serif;
+    font-size: 2.2rem;
+    color: #050E1F;
+    margin-bottom: 0.75rem;
+    letter-spacing: 0.5px;
+}
+
+main h2 {
+    font-family: "Lalezar", "Impact", "Arial Black", sans-serif;
+    font-size: 1.5rem;
+    color: #050E1F;
+    margin: 1.75rem 0 0.75rem;
+    border-left: 4px solid #D9A441;
+    padding-left: 0.75rem;
+}
+
+main p {
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+
+/* ===== Tombol / Link Aksi ===== */
+main > a,
+input[type="submit"] {
+    display: inline-block;
+    background-color: #D9A441;
+    color: #050E1F;
+    text-decoration: none;
+    font-weight: 600;
+    font-family: "Poppins", "Segoe UI", sans-serif;
+    padding: 0.65rem 1.4rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.25s ease, transform 0.15s ease;
+    margin: 0.75rem 0 1.5rem;
+    font-size: 0.95rem;
+}
+
+main > a:hover,
+input[type="submit"]:hover {
+    background-color: #c48f2e;
+    transform: translateY(-1px);
+}
+
+/* ===== Section ===== */
+section {
+    margin-bottom: 2rem;
+}
+
+/* ===== Daftar ===== */
+ol,
+ul {
+    margin: 0.75rem 0 1.25rem 1.5rem;
+}
+
+ol li,
+ul li {
+    margin-bottom: 0.4rem;
+}
+
+/* ===== Figure & Gambar Produk ===== */
+figure {
+    display: inline-block;
+    margin: 0.75rem 1rem 1rem 0;
+    text-align: center;
+    background-color: #ffffff;
+    border: 1px solid #e0e6ef;
+    border-radius: 10px;
+    padding: 0.75rem;
+    vertical-align: top;
+    box-shadow: 0 2px 8px rgba(5, 14, 31, 0.08);
+}
+
+figure img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #050E1F;
+}
+
+/* ===== Tabel ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(5, 14, 31, 0.06);
+}
+
+th,
+td {
+    padding: 0.75rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid #e0e6ef;
+}
+
+th {
+    background-color: #050E1F;
+    color: #F4F7FB;
+    font-weight: 600;
+}
+
+tr:nth-child(even) {
+    background-color: #f0f4fa;
+}
+
+tr:hover {
+    background-color: #e8eef8;
+}
+
+/* ===== Form ===== */
+form {
+    background-color: #ffffff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    border: 1px solid #e0e6ef;
+    max-width: 520px;
+    margin-bottom: 1.5rem;
+}
+
+label {
+    font-weight: 500;
+    display: inline-block;
+    margin-bottom: 0.25rem;
+}
+
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid #c5d0e0;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    background-color: #F4F7FB;
+    color: #000000;
+    margin-bottom: 0.5rem;
+    transition: border-color 0.2s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #D9A441;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* ===== Fieldset ===== */
+fieldset {
+    border: 1px solid #c5d0e0;
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    margin: 1rem 0;
+    background-color: #ffffff;
+}
+
+legend {
+    font-weight: 600;
+    color: #050E1F;
+    padding: 0 0.4rem;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 0.4rem;
+    accent-color: #D9A441;
+}
+
+/* ===== Iframe ===== */
+iframe {
+    max-width: 100%;
+    border-radius: 8px;
+    margin: 1rem 0;
+    display: block;
+}
+
+/* ===== Footer ===== */
+footer {
+    background-color: #050E1F;
+    color: #F4F7FB;
+    text-align: center;
+    padding: 1.25rem 1rem;
+    border-top: 2px solid #D9A441;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin: 0.3rem 0;
+}
+
+footer a {
+    color: #D9A441;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Responsif ===== */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+        padding: 0.75rem 1rem;
+    }
+
+    header img {
+        width: 60px;
+        height: 60px;
+    }
+
+    nav {
+        width: 100%;
+        gap: 0.35rem 0.75rem;
+    }
+
+    nav a {
+        font-size: 0.9rem;
+        padding: 0.35rem 0.6rem;
+    }
+
+    main {
+        padding: 1.5rem 1rem;
+    }
+
+    main h1 {
+        font-size: 1.75rem;
+    }
+
+    main h2 {
+        font-size: 1.3rem;
+    }
+
+    figure {
+        display: block;
+        margin: 0.75rem auto;
+        max-width: 260px;
+    }
+
+    table {
+        font-size: 0.9rem;
+    }
+
+    th,
+    td {
+        padding: 0.55rem 0.65rem;
+    }
+
+    form {
+        padding: 1.15rem;
+    }
+
+    iframe {
+        height: auto;
+        min-height: 220px;
+    }
+}
+
+@media (max-width: 480px) {
+    main h1 {
+        font-size: 1.5rem;
+    }
+
+    nav a {
+        font-size: 0.85rem;
+    }
+}
